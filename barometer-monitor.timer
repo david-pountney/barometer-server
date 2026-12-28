@@ -1,0 +1,11 @@
+[Unit]
+Description=Check barometer readings every minute
+
+[Timer]
+OnStartupSec=60
+OnUnitActiveSec=60
+AccuracySec=5
+Unit=barometer-monitor.service
+
+[Install]
+WantedBy=timers.target
