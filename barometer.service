@@ -1,0 +1,14 @@
+[Unit]
+Description=Barometer Flask Server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+EnvironmentFile=-%h/.config/barometer.env
+WorkingDirectory=%h/barometer-server
+ExecStart=%h/barometer-server/.venv/bin/python %h/barometer-server/server.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target
