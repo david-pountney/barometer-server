@@ -1,0 +1,12 @@
+[Unit]
+Description=Check barometer for missing readings
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+EnvironmentFile=-%h/.config/barometer.env
+WorkingDirectory=%h/barometer-server
+ExecStart=%h/barometer-server/.venv/bin/python %h/barometer-server/barometer_monitor.py
+TimeoutStartSec=45
+
