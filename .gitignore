@@ -1,0 +1,14 @@
+*.db*
+*.sqlite*
+*.lock
+*.tmp
+*_state.json
+*.env
+.env*
+venv/
+.venv/
+__pycache__/
+*.pyc
+migration-*/
+*.bak
+*.log
