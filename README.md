@@ -2,7 +2,7 @@
 
 Turn readings from an ESP32 and BMP390, or any device that can post JSON, into a local pressure and temperature dashboard. Compare station pressure with estimated sea-level pressure, see changes over 3, 6, 12 and 24 hours, and optionally record migraine timestamps alongside the weather history.
 
-The server uses Flask, Waitress and SQLite. You can try it without hardware. Sensor firmware and wiring are separate from this project.
+The server uses Flask, Waitress and SQLite. You can try it without hardware. For live readings, follow the [ESP32 and BMP390 wiring and firmware guide](firmware/README.md).
 
 ## First run
 
